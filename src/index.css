@@ -1,0 +1,17 @@
+@import "tailwindcss";
+@variant dark (&:where(.dark, .dark *));
+
+body {
+  font-family: Inter, system-ui, sans-serif;
+
+}
+
+.theme-dark {
+  background: #0a1022;
+  color: #f0f4ff;
+}
+
+.theme-light {
+  background: #f0f6ff;
+  color: #0a1022;
+}
